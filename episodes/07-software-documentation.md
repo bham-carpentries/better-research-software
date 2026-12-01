@@ -677,6 +677,29 @@ our documentation matches its purpose.
 Documentation guides such as [Write the Docs][write-the-docs], [The Good Docs Project][the-good-docs-project] and the [Diataxis framework][diataxis-framework]
 provide a range of resources including documentation templates to help to help us do this.
 
+For example, the Diataxis framework identifies four needs and their respective components of documentation.
+
+![Diataxis framework](fig/diataxis.png){alt='Diagram with the four needs of the diataxis framework: learning, goals, understanding, and information; and their respective documentation: tutorials, how-to guides, explanation, and reference'}
+
+Using the Diataxis framework, we can expand our documentation to mean the needs of the software user or developer.
+
+Let's start by adding a directory to contain our how-to guides and an empty file for a tutorial on changing the output filename.
+
+```bash
+(venv_spacewalks) $ mkdir docs/guides
+(venv_spacewalks) $ touch docs/guides/changing-output-filename.md
+```
+
+Then, we can add a section of the website to contain our guides. Edit the `mkdocs.yml` file to include the following `nav` section:
+
+```yaml
+nav:
+  - Home: index.md
+  - Guides:
+    - Changing the output filename: guides/changing-output-filename.md
+  - Reference: reference.md
+```
+
 :::::: challenge
 
 ### Spacewalks how-to guide (15 min)
