@@ -229,6 +229,15 @@ The second argument is the path the CSV output file.
 ::::::::::::::::::::::::
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+Let's commit and push our changes:
+
+```bash
+(venv_spacewalks) $ git add README.md
+(venv_spacewalks) $ git commit -m "Add README.md"
+(venv_spacewalks) $ git push origin main
+```
+
+If you go to your repository on GitHub you will see the `README.md` file rendered below the code.
 
 ### LICENSE file
 
