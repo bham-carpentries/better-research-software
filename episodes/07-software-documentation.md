@@ -469,11 +469,8 @@ theme:
   name: "material"
   font: false
 nav:
-  - Spacewalks Documentation: index.md
-  - Tutorials: tutorials.md
-  - How-To Guides: how-to-guides.md
+  - Home: index.md
   - Reference: reference.md
-  - Background: explanation.md
 ```
 
 Note `font: false` variable is for GDPR compliance; `use_directory_url: false` variable tells MKDocs tools how to 
@@ -489,27 +486,21 @@ theme:
   name: "material"
   font: false
 nav:
-  - Spacewalks Documentation: index.md
-  - Tutorials: tutorials.md
-  - How-To Guides: how-to-guides.md
+  - Home: index.md
   - Reference: reference.md
-  - Background: explanation.md
 
 plugins:
   - mkdocstrings
 
 ```
 
-Let's populate our `docs/` folder to match our configuration file.
+Let's create a `reference.md` file in our `docs/` folder to contain a reference manual for our code.
 
 ```bash
-(venv_spacewalks) $ touch docs/tutorials.md
-(venv_spacewalks) $ touch docs/how-to-guides.md
 (venv_spacewalks) $ touch docs/reference.md
-(venv_spacewalks) $ touch docs/explanation.md
 ```
 
-Let's populate our reference file `reference.md` with some preamble to include
+Let's populate `reference.md` with some preamble to include
 before the reference manual that will be generated from the docstrings we created.
 
 ```markdown
