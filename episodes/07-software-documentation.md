@@ -511,6 +511,9 @@ It is provided as a reference manual.
 
 ```
 
+The line `::: eva_data_analysis` is a special directive which the `mkdocstrings`
+plugin uses to automatically populate our reference manual.
+
 Finally, let's build our documentation.
 
 ```bash
