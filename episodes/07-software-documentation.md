@@ -178,39 +178,54 @@ Extend the README for Spacewalks by adding:
 
 Installation instructions:
 
-NB: In the solution below the back ticks of each code block have been escaped to avoid rendering issues (if you are 
-copying and pasting the text, make sure you unescape them).
+````markdown
+## Installation
 
-```text
-## Installation instructions
-
-- Clone the Spacewalks repository to your local machine using Git.
+Clone the Spacewalks repository to your local machine using Git.
 If you don't have Git installed, you can download it from the official Git website.
 
+```bash
 git clone https://github.com/your-repository-url/spacewalks.git
 cd spacewalks
-
-
-- Install the necessary dependencies:
-python3 -m pip install pandas==2.2.2 matplotlib==3.8.4 numpy==2.0.0 pytest==7.4.2
-
-- To ensure everything is working correctly, run the tests using pytest.
-python3 -m pytest
 ```
+
+Create and activate a virtual environment with at least Python 3.12:
+
+```bash
+python -m venv venv_spacewalks
+source venv_spacewalks/bin/activate      # macOS and Linux
+source venv_spacewalks/Scripts/activate  # Windows
+```
+
+Install the necessary dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+To ensure everything is working correctly, run the tests using pytest.
+
+```bash
+python -m pytest
+```
+````
 
 Usage instructions:
 
-```text
-## Usage Example
+````markdown
+## Usage
 
-To run an analysis using the eva_data_analysis.py script from the command line terminal,
+To run an analysis using the `eva_data_analysis.py` script from the command line terminal,
 launch the script using Python as follows:
 
-python3 eva_data_analysis.py eva-data.json eva-data.csv
+```bash
+python eva_data_analysis.py eva-data.json eva-data.csv
+```
 
 The first argument is path to the JSON data file.
 The second argument is the path the CSV output file.
-```
+````
+
 ::::::::::::::::::::::::
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
