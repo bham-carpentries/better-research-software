@@ -111,30 +111,14 @@ CITATION.
 Let’s look at each of these files in turn.
 
 ### README file
+
 A README file acts as a “landing page” for your code repository on GitHub and should provide sufficient information for users to and developers to get started using your code.
 
-::: challenge
+::: callout
 
-### README and the FAIR principles  (10 min)
+### README and the FAIR principles
 
-The following lists some of the major sections you may find in a typical README file.
-Which are **essential** to support the [FAIR software][fair-principles-research-software] (Findable, Accessible, Interoperable, Reusable) principles and which are good to have but **optional**?
-
-- Description and purpose of the code
-- Audience (who the code is intended for)
-- Installation instructions
-- Pointers to dependencies and their versions (e.g. `requirements.txt` or `pyproject.toml`)
-- Contribution guidelines
-- How to get help
-- License
-- Software citation
-- Usage examples
-- FAQs
-- Code of Conduct
-
-:::::::::::::::::::::::: solution
-
-To support the FAIR principles (Findability, Accessibility, Interoperability, and Reusability), certain sections in a README file are more important than others.
+To support the [FAIR software][fair-principles-research-software] principles (Findability, Accessibility, Interoperability, and Reusability), certain sections in a README file are more important than others.
 Below is a breakdown of the sections that are *essential* or *optional* in a README to align with these principles.
 
 #### Essential
@@ -154,10 +138,7 @@ Below is a breakdown of the sections that are *essential* or *optional* in a REA
 - **FAQs** - provide answers to common questions, aiding in troubleshooting and improving accessibility.
 - **Code of Conduct** - sets expectations for behaviour in the community, fostering a welcoming environment and enhancing accessibility.
 
-::::::::::::::::::::::::
-
 :::
-
 
 Let's create a simple README for our repository - from VS Code or command line terminal create file `README.md` (in 
 Markdown format) or `README.txt` (in plain text format).
