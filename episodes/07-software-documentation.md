@@ -677,14 +677,16 @@ For example, the Diataxis framework identifies four needs and their respective c
 
 Using the Diataxis framework, we can expand our documentation to mean the needs of the software user or developer.
 
-Let's start by adding a directory to contain our how-to guides and an empty file for a tutorial on changing the output filename.
+### How-to guides
+
+Let's start by adding a directory to contain our how-to guides and an empty file for a guide on changing the output CSV filename.
 
 ```bash
 (venv_spacewalks) $ mkdir docs/guides
 (venv_spacewalks) $ touch docs/guides/changing-output-filename.md
 ```
 
-Then, we can add a section of the website to contain our guides. Edit the `mkdocs.yml` file to include the following `nav` section:
+Then, we can add a section of the website to contain our guides. Edit the `mkdocs.yml` file to include the following in the `nav` section:
 
 ```yaml
 nav:
