@@ -149,41 +149,23 @@ We can start by adding a one-liner that explains the purpose of our code and who
 You may want to share the following README excerpts directly in chat or the shared notes document with learners to copy-paste.
 ::::::::::::::::::::::
 
-```text
+```markdown
 # Spacewalks
 
-## Overview
 Spacewalks is a Python analysis tool for researchers to generate visualisations
 and statistical summaries of NASA's extravehicular activity datasets.
 ```
 
 Now let's add a list of Spacewalks' key features:
 
-```text
-## Features
-Key features of Spacewalks:
+```markdown
+Spacewalks contains the `eva_data_analysis.py` script which:
 
 - Generates a CSV table of summary statistics of extravehicular activity crew sizes
 - Generates a line plot to show the cumulative duration of space walks over time
 ```
 
-Now let's tell users about any pre-requisites required to run the software:
-
-```text
-## Pre-requisites
-
-Spacewalks was developed using Python version 3.12
-
-To install and run Spacewalks you will need have Python >=3.12 
-installed. You will also need the following libraries (minimum versions in brackets)
-
-- [NumPy](https://www.numpy.org/) >=2.0.0 - Spacewalk's test suite uses NumPy's statistical functions
-- [Matplotlib](https://matplotlib.org/stable/index.html) >=3.0.0  - Spacewalks uses Matplotlib to make plots
-- [pytest](https://docs.pytest.org/en/8.2.x/#) >=8.2.0  - Spacewalks uses pytest for testing
-- [pandas](https://pandas.pydata.org/) >= 2.2.0 - Spacewalks uses pandas for data frame manipulation 
-```
-
-:::  challenge
+::: challenge
 
 ### Spacewalks README (10 min)
 
