@@ -375,7 +375,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Software documentation</h1>
-        <p>Last updated on 2026-09-17 |
+        <p>Last updated on 2026-12-07 |
 
         <a href="https://github.com/carpentries-incubator/better-research-software/edit/main/episodes/07-software-documentation.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -557,46 +557,19 @@ documentation may be sufficient: README, LICENSE and CITATION.</p>
 <p>A README file acts as a “landing page” for your code repository on
 GitHub and should provide sufficient information for users to and
 developers to get started using your code.</p>
-<div id="readme-and-the-fair-principles-10-min" class="callout challenge">
+<div id="readme-and-the-fair-principles" class="callout">
 <div class="callout-square">
-<i class="callout-icon" data-feather="zap"></i>
+<i class="callout-icon" data-feather="bell"></i>
 </div>
-<span class="callout-header">Challenge</span>
-<div id="readme-and-the-fair-principles-10-min" class="callout-inner">
-<h3 class="callout-title">README and the FAIR principles (10 min)</h3>
+<span class="callout-header">Callout</span>
+<div id="readme-and-the-fair-principles" class="callout-inner">
+<h3 class="callout-title">README and the FAIR principles</h3>
 <div class="callout-content">
-<p>The following lists some of the major sections you may find in a
-typical README file. Which are <strong>essential</strong> to support the
-<a href="https://doi.org/10.1038/s41597-022-01710-x" class="external-link">FAIR software</a>
-(Findable, Accessible, Interoperable, Reusable) principles and which are
-good to have but <strong>optional</strong>?</p>
-<ul><li>Description and purpose of the code</li>
-<li>Audience (who the code is intended for)</li>
-<li>Installation instructions</li>
-<li>Pointers to dependencies and their versions
-(e.g. <code>requirements.txt</code> or <code>pyproject.toml</code>)</li>
-<li>Contribution guidelines</li>
-<li>How to get help</li>
-<li>License</li>
-<li>Software citation</li>
-<li>Usage examples</li>
-<li>FAQs</li>
-<li>Code of Conduct</li>
-</ul></div>
-</div>
-</div>
-<div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
-<div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
-  <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
-</button>
-<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
-<div class="accordion-body">
-<p>To support the FAIR principles (Findability, Accessibility,
-Interoperability, and Reusability), certain sections in a README file
-are more important than others. Below is a breakdown of the sections
-that are <em>essential</em> or <em>optional</em> in a README to align
-with these principles.</p>
+<p>To support the <a href="https://doi.org/10.1038/s41597-022-01710-x" class="external-link">FAIR software</a>
+principles (Findability, Accessibility, Interoperability, and
+Reusability), certain sections in a README file are more important than
+others. Below is a breakdown of the sections that are <em>essential</em>
+or <em>optional</em> in a README to align with these principles.</p>
 <div class="section level4">
 <h4 id="essential">Essential<a class="anchor" aria-label="anchor" href="#essential"></a></h4>
 <ul><li>
@@ -645,37 +618,29 @@ accessibility.</li>
 </div>
 </div>
 </div>
-</div>
 <p>Let’s create a simple README for our repository - from VS Code or
 command line terminal create file <code>README.md</code> (in Markdown
 format) or <code>README.txt</code> (in plain text format).</p>
 <p>We can start by adding a one-liner that explains the purpose of our
 code and who it is for.</p>
 
-<pre class="text"><code># Spacewalks
-
-## Overview
-Spacewalks is a Python analysis tool for researchers to generate visualisations
-and statistical summaries of NASA's extravehicular activity datasets.</code></pre>
+<div class="codewrapper sourceCode" id="cb2">
+<h3 class="code-label">MARKDOWN<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode markdown" tabindex="0"><code class="sourceCode markdown"><span id="cb2-1"><a href="#cb2-1" tabindex="-1" aria-label="code-block-2-1"></a><span class="fu"># Spacewalks</span></span>
+<span id="cb2-2"><a href="#cb2-2" tabindex="-1" aria-label="code-block-2-2"></a></span>
+<span id="cb2-3"><a href="#cb2-3" tabindex="-1" aria-label="code-block-2-3"></a>Spacewalks is a Python analysis tool for researchers to generate visualisations</span>
+<span id="cb2-4"><a href="#cb2-4" tabindex="-1" aria-label="code-block-2-4"></a>and statistical summaries of NASA's extravehicular activity datasets.</span></code></pre>
+</div>
 <p>Now let’s add a list of Spacewalks’ key features:</p>
-<pre class="text"><code>## Features
-Key features of Spacewalks:
-
-- Generates a CSV table of summary statistics of extravehicular activity crew sizes
-- Generates a line plot to show the cumulative duration of space walks over time</code></pre>
-<p>Now let’s tell users about any pre-requisites required to run the
-software:</p>
-<pre class="text"><code>## Pre-requisites
-
-Spacewalks was developed using Python version 3.12
-
-To install and run Spacewalks you will need have Python &gt;=3.12
-installed. You will also need the following libraries (minimum versions in brackets)
-
-- [NumPy](https://www.numpy.org/) &gt;=2.0.0 - Spacewalk's test suite uses NumPy's statistical functions
-- [Matplotlib](https://matplotlib.org/stable/index.html) &gt;=3.0.0  - Spacewalks uses Matplotlib to make plots
-- [pytest](https://docs.pytest.org/en/8.2.x/#) &gt;=8.2.0  - Spacewalks uses pytest for testing
-- [pandas](https://pandas.pydata.org/) &gt;= 2.2.0 - Spacewalks uses pandas for data frame manipulation </code></pre>
+<div class="codewrapper sourceCode" id="cb3">
+<h3 class="code-label">MARKDOWN<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode markdown" tabindex="0"><code class="sourceCode markdown"><span id="cb3-1"><a href="#cb3-1" tabindex="-1" aria-label="code-block-3-1"></a>Spacewalks contains the <span class="in">`eva_data_analysis.py`</span> script which:</span>
+<span id="cb3-2"><a href="#cb3-2" tabindex="-1" aria-label="code-block-3-2"></a></span>
+<span id="cb3-3"><a href="#cb3-3" tabindex="-1" aria-label="code-block-3-3"></a><span class="ss">- </span>Generates a CSV table of summary statistics of extravehicular activity crew sizes</span>
+<span id="cb3-4"><a href="#cb3-4" tabindex="-1" aria-label="code-block-3-4"></a><span class="ss">- </span>Generates a line plot to show the cumulative duration of space walks over time</span></code></pre>
+</div>
 <div id="spacewalks-readme-10-min" class="callout challenge">
 <div class="callout-square">
 <i class="callout-icon" data-feather="zap"></i>
@@ -690,45 +655,77 @@ installed. You will also need the following libraries (minimum versions in brack
 </ol></div>
 </div>
 </div>
-<div id="accordionSolution2" class="accordion challenge-accordion accordion-flush">
+<div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
 <div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
-  <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
+  <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
 <p>Installation instructions:</p>
-<p>NB: In the solution below the back ticks of each code block have been
-escaped to avoid rendering issues (if you are copying and pasting the
-text, make sure you unescape them).</p>
-<pre class="text"><code>## Installation instructions
-
-- Clone the Spacewalks repository to your local machine using Git.
-If you don't have Git installed, you can download it from the official Git website.
-
-git clone https://github.com/your-repository-url/spacewalks.git
-cd spacewalks
-
-
-- Install the necessary dependencies:
-python3 -m pip install pandas==2.2.2 matplotlib==3.8.4 numpy==2.0.0 pytest==7.4.2
-
-- To ensure everything is working correctly, run the tests using pytest.
-python3 -m pytest</code></pre>
+<div class="codewrapper sourceCode" id="cb4">
+<h3 class="code-label">MARKDOWN<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode markdown" tabindex="0"><code class="sourceCode markdown"><span id="cb4-1"><a href="#cb4-1" tabindex="-1" aria-label="code-block-4-1"></a><span class="fu">## Installation</span></span>
+<span id="cb4-2"><a href="#cb4-2" tabindex="-1" aria-label="code-block-4-2"></a></span>
+<span id="cb4-3"><a href="#cb4-3" tabindex="-1" aria-label="code-block-4-3"></a>Clone the Spacewalks repository to your local machine using Git.</span>
+<span id="cb4-4"><a href="#cb4-4" tabindex="-1" aria-label="code-block-4-4"></a>If you don't have Git installed, you can download it from the official Git website.</span>
+<span id="cb4-5"><a href="#cb4-5" tabindex="-1" aria-label="code-block-4-5"></a></span>
+<span id="cb4-6"><a href="#cb4-6" tabindex="-1" aria-label="code-block-4-6"></a><span class="in">```bash</span></span>
+<span id="cb4-7"><a href="#cb4-7" tabindex="-1" aria-label="code-block-4-7"></a><span class="fu">git</span> clone https://github.com/your-repository-url/spacewalks.git</span>
+<span id="cb4-8"><a href="#cb4-8" tabindex="-1" aria-label="code-block-4-8"></a><span class="bu">cd</span> spacewalks</span>
+<span id="cb4-9"><a href="#cb4-9" tabindex="-1" aria-label="code-block-4-9"></a><span class="in">```</span></span>
+<span id="cb4-10"><a href="#cb4-10" tabindex="-1" aria-label="code-block-4-10"></a></span>
+<span id="cb4-11"><a href="#cb4-11" tabindex="-1" aria-label="code-block-4-11"></a>Create and activate a virtual environment with at least Python 3.12:</span>
+<span id="cb4-12"><a href="#cb4-12" tabindex="-1" aria-label="code-block-4-12"></a></span>
+<span id="cb4-13"><a href="#cb4-13" tabindex="-1" aria-label="code-block-4-13"></a><span class="in">```bash</span></span>
+<span id="cb4-14"><a href="#cb4-14" tabindex="-1" aria-label="code-block-4-14"></a><span class="ex">python</span> <span class="at">-m</span> venv venv_spacewalks</span>
+<span id="cb4-15"><a href="#cb4-15" tabindex="-1" aria-label="code-block-4-15"></a><span class="bu">source</span> venv_spacewalks/bin/activate      <span class="co"># macOS and Linux</span></span>
+<span id="cb4-16"><a href="#cb4-16" tabindex="-1" aria-label="code-block-4-16"></a><span class="bu">source</span> venv_spacewalks/Scripts/activate  <span class="co"># Windows</span></span>
+<span id="cb4-17"><a href="#cb4-17" tabindex="-1" aria-label="code-block-4-17"></a><span class="in">```</span></span>
+<span id="cb4-18"><a href="#cb4-18" tabindex="-1" aria-label="code-block-4-18"></a></span>
+<span id="cb4-19"><a href="#cb4-19" tabindex="-1" aria-label="code-block-4-19"></a>Install the necessary dependencies:</span>
+<span id="cb4-20"><a href="#cb4-20" tabindex="-1" aria-label="code-block-4-20"></a></span>
+<span id="cb4-21"><a href="#cb4-21" tabindex="-1" aria-label="code-block-4-21"></a><span class="in">```bash</span></span>
+<span id="cb4-22"><a href="#cb4-22" tabindex="-1" aria-label="code-block-4-22"></a><span class="ex">python</span> <span class="at">-m</span> pip install <span class="at">-r</span> requirements.txt</span>
+<span id="cb4-23"><a href="#cb4-23" tabindex="-1" aria-label="code-block-4-23"></a><span class="in">```</span></span>
+<span id="cb4-24"><a href="#cb4-24" tabindex="-1" aria-label="code-block-4-24"></a></span>
+<span id="cb4-25"><a href="#cb4-25" tabindex="-1" aria-label="code-block-4-25"></a>To ensure everything is working correctly, run the tests using pytest.</span>
+<span id="cb4-26"><a href="#cb4-26" tabindex="-1" aria-label="code-block-4-26"></a></span>
+<span id="cb4-27"><a href="#cb4-27" tabindex="-1" aria-label="code-block-4-27"></a><span class="in">```bash</span></span>
+<span id="cb4-28"><a href="#cb4-28" tabindex="-1" aria-label="code-block-4-28"></a><span class="ex">python</span> <span class="at">-m</span> pytest</span>
+<span id="cb4-29"><a href="#cb4-29" tabindex="-1" aria-label="code-block-4-29"></a><span class="in">```</span></span></code></pre>
+</div>
 <p>Usage instructions:</p>
-<pre class="text"><code>## Usage Example
-
-To run an analysis using the eva_data_analysis.py script from the command line terminal,
-launch the script using Python as follows:
-
-python3 eva_data_analysis.py eva-data.json eva-data.csv
-
-The first argument is path to the JSON data file.
-The second argument is the path the CSV output file.</code></pre>
+<div class="codewrapper sourceCode" id="cb5">
+<h3 class="code-label">MARKDOWN<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode markdown" tabindex="0"><code class="sourceCode markdown"><span id="cb5-1"><a href="#cb5-1" tabindex="-1" aria-label="code-block-5-1"></a><span class="fu">## Usage</span></span>
+<span id="cb5-2"><a href="#cb5-2" tabindex="-1" aria-label="code-block-5-2"></a></span>
+<span id="cb5-3"><a href="#cb5-3" tabindex="-1" aria-label="code-block-5-3"></a>To run an analysis using the <span class="in">`eva_data_analysis.py`</span> script from the command line terminal,</span>
+<span id="cb5-4"><a href="#cb5-4" tabindex="-1" aria-label="code-block-5-4"></a>launch the script using Python as follows:</span>
+<span id="cb5-5"><a href="#cb5-5" tabindex="-1" aria-label="code-block-5-5"></a></span>
+<span id="cb5-6"><a href="#cb5-6" tabindex="-1" aria-label="code-block-5-6"></a><span class="in">```bash</span></span>
+<span id="cb5-7"><a href="#cb5-7" tabindex="-1" aria-label="code-block-5-7"></a><span class="ex">python</span> eva_data_analysis.py eva-data.json eva-data.csv</span>
+<span id="cb5-8"><a href="#cb5-8" tabindex="-1" aria-label="code-block-5-8"></a><span class="in">```</span></span>
+<span id="cb5-9"><a href="#cb5-9" tabindex="-1" aria-label="code-block-5-9"></a></span>
+<span id="cb5-10"><a href="#cb5-10" tabindex="-1" aria-label="code-block-5-10"></a>The first argument is path to the JSON data file.</span>
+<span id="cb5-11"><a href="#cb5-11" tabindex="-1" aria-label="code-block-5-11"></a>The second argument is the path the CSV output file.</span></code></pre>
 </div>
 </div>
 </div>
 </div>
+</div>
+<p>Let’s commit and push our changes:</p>
+<div class="codewrapper sourceCode" id="cb6">
+<h3 class="code-label">BASH<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="sourceCode bash" tabindex="0"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" tabindex="-1" aria-label="code-block-6-1"></a><span class="kw">(</span><span class="ex">venv_spacewalks</span><span class="kw">)</span> <span class="ex">$</span> git add README.md</span>
+<span id="cb6-2"><a href="#cb6-2" tabindex="-1" aria-label="code-block-6-2"></a><span class="kw">(</span><span class="ex">venv_spacewalks</span><span class="kw">)</span> <span class="ex">$</span> git commit <span class="at">-m</span> <span class="st">"Add README.md"</span></span>
+<span id="cb6-3"><a href="#cb6-3" tabindex="-1" aria-label="code-block-6-3"></a><span class="kw">(</span><span class="ex">venv_spacewalks</span><span class="kw">)</span> <span class="ex">$</span> git push origin main</span></code></pre>
+</div>
+<p>If you go to your repository on GitHub you will see the
+<code>README.md</code> file rendered below the code.</p>
 </div>
 <div class="section level3">
 <h3 id="license-file">LICENSE file<a class="anchor" aria-label="anchor" href="#license-file"></a></h3>
@@ -798,12 +795,12 @@ your code repository.</p>
 </div>
 </div>
 </div>
-<div id="accordionSolution3" class="accordion challenge-accordion accordion-flush">
+<div id="accordionSolution2" class="accordion challenge-accordion accordion-flush">
 <div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
-  <h4 class="accordion-header" id="headingSolution3"> Show me the solution </h4>
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
+  <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution3" class="accordion-collapse collapse" aria-labelledby="headingSolution3" data-bs-parent="#accordionSolution3">
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
 <div class="accordion-body">
 <ol style="list-style-type: decimal"><li>Licence can be done in either of the following two ways:
 <ol style="list-style-type: lower-alpha"><li>Create a LICENSE file in the root of your software repository on
@@ -928,7 +925,7 @@ form to update various fields.</p>
 <p>To cite our software (or dataset), once a CFF file has been pushed to
 our remote repository, GitHub’s “Cite this repository” button can be
 used to generate a citation in various formats (APA, BibTeX).</p>
-<div id="callout3" class="callout">
+<div id="callout4" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
 </div>
@@ -1259,12 +1256,12 @@ dataset generated by the Spacewalks software.</p></li>
 </ol></div>
 </div>
 </div>
-<div id="accordionSolution4" class="accordion challenge-accordion accordion-flush">
+<div id="accordionSolution3" class="accordion challenge-accordion accordion-flush">
 <div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution4" aria-expanded="false" aria-controls="collapseSolution4">
-  <h4 class="accordion-header" id="headingSolution4"> Show me the solution </h4>
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
+  <h4 class="accordion-header" id="headingSolution3"> Show me the solution </h4>
 </button>
-<div id="collapseSolution4" class="accordion-collapse collapse" aria-labelledby="headingSolution4" data-bs-parent="#accordionSolution4">
+<div id="collapseSolution3" class="accordion-collapse collapse" aria-labelledby="headingSolution3" data-bs-parent="#accordionSolution3">
 <div class="accordion-body">
 <p>An effective how-to guide should:</p>
 <ul><li>be goal oriented and focus on action</li>
@@ -1313,12 +1310,12 @@ dataset when running the analysis script.</p>
 </div>
 </div>
 </div>
-<div id="accordionSolution5" class="accordion challenge-accordion accordion-flush">
+<div id="accordionSolution4" class="accordion challenge-accordion accordion-flush">
 <div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution5" aria-expanded="false" aria-controls="collapseSolution5">
-  <h4 class="accordion-header" id="headingSolution5"> Show me the solution </h4>
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution4" aria-expanded="false" aria-controls="collapseSolution4">
+  <h4 class="accordion-header" id="headingSolution4"> Show me the solution </h4>
 </button>
-<div id="collapseSolution5" class="accordion-collapse collapse" aria-labelledby="headingSolution5" data-bs-parent="#accordionSolution5">
+<div id="collapseSolution4" class="accordion-collapse collapse" aria-labelledby="headingSolution4" data-bs-parent="#accordionSolution4">
 <div class="accordion-body">
 <p>Here is what an example tutorial may look like.</p>
 <pre><code>## Introduction
@@ -1434,12 +1431,12 @@ our example how-to guide?</p>
 </div>
 </div>
 </div>
-<div id="accordionSolution6" class="accordion challenge-accordion accordion-flush">
+<div id="accordionSolution5" class="accordion challenge-accordion accordion-flush">
 <div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution6" aria-expanded="false" aria-controls="collapseSolution6">
-  <h4 class="accordion-header" id="headingSolution6"> Show me the solution </h4>
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution5" aria-expanded="false" aria-controls="collapseSolution5">
+  <h4 class="accordion-header" id="headingSolution5"> Show me the solution </h4>
 </button>
-<div id="collapseSolution6" class="accordion-collapse collapse" aria-labelledby="headingSolution6" data-bs-parent="#accordionSolution6">
+<div id="collapseSolution5" class="accordion-collapse collapse" aria-labelledby="headingSolution5" data-bs-parent="#accordionSolution5">
 <div class="accordion-body">
 <p>In terms of content:</p>
 <ul><li>The tutorial clearly signposts what will be covered</li>
@@ -1596,8 +1593,8 @@ any links that you are not going to use.
   "url": "https://carpentries-incubator.github.io/better-research-software/07-software-documentation.html",
   "identifier": "https://carpentries-incubator.github.io/better-research-software/07-software-documentation.html",
   "dateCreated": "2023-10-03",
-  "dateModified": "2026-09-17",
-  "datePublished": "2026-12-01"
+  "dateModified": "2026-12-07",
+  "datePublished": "2026-12-07"
 }
 
   </script><script>
