@@ -111,30 +111,14 @@ CITATION.
 Let’s look at each of these files in turn.
 
 ### README file
+
 A README file acts as a “landing page” for your code repository on GitHub and should provide sufficient information for users to and developers to get started using your code.
 
-::: challenge
+::: callout
 
-### README and the FAIR principles  (10 min)
+### README and the FAIR principles
 
-The following lists some of the major sections you may find in a typical README file.
-Which are **essential** to support the [FAIR software][fair-principles-research-software] (Findable, Accessible, Interoperable, Reusable) principles and which are good to have but **optional**?
-
-- Description and purpose of the code
-- Audience (who the code is intended for)
-- Installation instructions
-- Pointers to dependencies and their versions (e.g. `requirements.txt` or `pyproject.toml`)
-- Contribution guidelines
-- How to get help
-- License
-- Software citation
-- Usage examples
-- FAQs
-- Code of Conduct
-
-:::::::::::::::::::::::: solution
-
-To support the FAIR principles (Findability, Accessibility, Interoperability, and Reusability), certain sections in a README file are more important than others.
+To support the [FAIR software][fair-principles-research-software] principles (Findability, Accessibility, Interoperability, and Reusability), certain sections in a README file are more important than others.
 Below is a breakdown of the sections that are *essential* or *optional* in a README to align with these principles.
 
 #### Essential
@@ -154,10 +138,7 @@ Below is a breakdown of the sections that are *essential* or *optional* in a REA
 - **FAQs** - provide answers to common questions, aiding in troubleshooting and improving accessibility.
 - **Code of Conduct** - sets expectations for behaviour in the community, fostering a welcoming environment and enhancing accessibility.
 
-::::::::::::::::::::::::
-
 :::
-
 
 Let's create a simple README for our repository - from VS Code or command line terminal create file `README.md` (in 
 Markdown format) or `README.txt` (in plain text format).
@@ -168,41 +149,23 @@ We can start by adding a one-liner that explains the purpose of our code and who
 You may want to share the following README excerpts directly in chat or the shared notes document with learners to copy-paste.
 ::::::::::::::::::::::
 
-```text
+```markdown
 # Spacewalks
 
-## Overview
 Spacewalks is a Python analysis tool for researchers to generate visualisations
 and statistical summaries of NASA's extravehicular activity datasets.
 ```
 
 Now let's add a list of Spacewalks' key features:
 
-```text
-## Features
-Key features of Spacewalks:
+```markdown
+Spacewalks contains the `eva_data_analysis.py` script which:
 
 - Generates a CSV table of summary statistics of extravehicular activity crew sizes
 - Generates a line plot to show the cumulative duration of space walks over time
 ```
 
-Now let's tell users about any pre-requisites required to run the software:
-
-```text
-## Pre-requisites
-
-Spacewalks was developed using Python version 3.12
-
-To install and run Spacewalks you will need have Python >=3.12 
-installed. You will also need the following libraries (minimum versions in brackets)
-
-- [NumPy](https://www.numpy.org/) >=2.0.0 - Spacewalk's test suite uses NumPy's statistical functions
-- [Matplotlib](https://matplotlib.org/stable/index.html) >=3.0.0  - Spacewalks uses Matplotlib to make plots
-- [pytest](https://docs.pytest.org/en/8.2.x/#) >=8.2.0  - Spacewalks uses pytest for testing
-- [pandas](https://pandas.pydata.org/) >= 2.2.0 - Spacewalks uses pandas for data frame manipulation 
-```
-
-:::  challenge
+::: challenge
 
 ### Spacewalks README (10 min)
 
@@ -215,42 +178,66 @@ Extend the README for Spacewalks by adding:
 
 Installation instructions:
 
-NB: In the solution below the back ticks of each code block have been escaped to avoid rendering issues (if you are 
-copying and pasting the text, make sure you unescape them).
+````markdown
+## Installation
 
-```text
-## Installation instructions
-
-- Clone the Spacewalks repository to your local machine using Git.
+Clone the Spacewalks repository to your local machine using Git.
 If you don't have Git installed, you can download it from the official Git website.
 
+```bash
 git clone https://github.com/your-repository-url/spacewalks.git
 cd spacewalks
-
-
-- Install the necessary dependencies:
-python3 -m pip install pandas==2.2.2 matplotlib==3.8.4 numpy==2.0.0 pytest==7.4.2
-
-- To ensure everything is working correctly, run the tests using pytest.
-python3 -m pytest
 ```
+
+Create and activate a virtual environment with at least Python 3.12:
+
+```bash
+python -m venv venv_spacewalks
+source venv_spacewalks/bin/activate      # macOS and Linux
+source venv_spacewalks/Scripts/activate  # Windows
+```
+
+Install the necessary dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+To ensure everything is working correctly, run the tests using pytest.
+
+```bash
+python -m pytest
+```
+````
 
 Usage instructions:
 
-```text
-## Usage Example
+````markdown
+## Usage
 
-To run an analysis using the eva_data_analysis.py script from the command line terminal,
+To run an analysis using the `eva_data_analysis.py` script from the command line terminal,
 launch the script using Python as follows:
 
-python3 eva_data_analysis.py eva-data.json eva-data.csv
+```bash
+python eva_data_analysis.py eva-data.json eva-data.csv
+```
 
 The first argument is path to the JSON data file.
 The second argument is the path the CSV output file.
-```
+````
+
 ::::::::::::::::::::::::
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
+Let's commit and push our changes:
+
+```bash
+(venv_spacewalks) $ git add README.md
+(venv_spacewalks) $ git commit -m "Add README.md"
+(venv_spacewalks) $ git push origin main
+```
+
+If you go to your repository on GitHub you will see the `README.md` file rendered below the code.
 
 ### LICENSE file
 
