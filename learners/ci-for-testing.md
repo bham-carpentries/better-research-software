@@ -285,7 +285,7 @@ we can use a feature called **build matrices**
 which really shows the value of using CI to test at scale.
 
 Suppose the intended users of our software use either Ubuntu, Mac OS, or Windows,
-and have Python versions 3.11 through 3.13 installed,
+and have Python versions 3.12 or 3.13 installed,
 and we want to support all of these.
 Assuming we have a suitable test suite,
 it would take a considerable amount of time to set up testing platforms
@@ -350,9 +350,9 @@ jobs:
 
 The `{{ }}` are used
 as a means to reference configuration values from the matrix.
-This way, every possible permutation of Python versions 3.10 through 3.12
+This way, every possible permutation of Python versions 3.12 and 3.13
 with the latest versions of Ubuntu, Mac OS and Windows operating systems
-will be tested, and we can expect 9 build jobs in total.
+will be tested, and we can expect 6 build jobs in total.
 We can also use this in the `name` key of the step to accurately reflect what it is doing
 (e.g. which Python version is being setup).
 This will be reflected in the GitHub Action output, making parsing those logs easier.
