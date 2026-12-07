@@ -846,10 +846,6 @@ cleaned-eva-data.csv
 
 :::::::::::::::::::::::::::::::::::::
 
-:::::::::::::::::::::::: instructor
-
-### Tutorial vs. how-to guide
-
 Here are some examples of how the content and language of the tutorial differs from the how-to guide.
 
 In terms of content:
@@ -863,8 +859,6 @@ In terms of language:
 
 - The tutorial uses the "we" language
 - The tutorial uses imperative to provide clear instructions, e.g. "First do x, then do y."
-
-:::::::::::::::::::::::::::::::::
 
 ## Summary
 
