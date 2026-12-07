@@ -660,7 +660,7 @@ provide a range of resources including documentation templates to help to help u
 
 For example, the Diataxis framework identifies four needs and their respective components of documentation.
 
-![Diataxis framework](fig/diataxis.png){alt='Diagram with the four needs of the diataxis framework: learning, goals, understanding, and information; and their respective documentation: tutorials, how-to guides, explanation, and reference'}
+!["[Diataxis framework][diataxis-framework]" by Daniele Procida is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).](fig/diataxis.png){alt='Diagram with the four needs of the diataxis framework: learning, goals, understanding, and information; and their respective documentation: tutorials, how-to guides, explanation, and reference'}
 
 Using the Diataxis framework, we can expand our documentation to mean the needs of the software user or developer.
 
