@@ -350,7 +350,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Continuous Integration for automated testing</h1>
-        <p>Last updated on 2026-06-05 |
+        <p>Last updated on 2026-12-07 |
 
         <a href="https://github.com/carpentries-incubator/better-research-software/edit/main/learners/ci-for-testing.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -660,8 +660,8 @@ and these tests will run, so let’s make a change.</p>
 called <strong>build matrices</strong> which really shows the value of
 using CI to test at scale.</p>
 <p>Suppose the intended users of our software use either Ubuntu, Mac OS,
-or Windows, and have Python versions 3.11 through 3.13 installed, and we
-want to support all of these. Assuming we have a suitable test suite, it
+or Windows, and have Python versions 3.12 or 3.13 installed, and we want
+to support all of these. Assuming we have a suitable test suite, it
 would take a considerable amount of time to set up testing platforms to
 run our tests across all these platform combinations. Fortunately, CI
 can do the hard work for us very easily.</p>
@@ -693,7 +693,7 @@ following:</p>
 <span id="cb15-11"><a href="#cb15-11" tabindex="-1" aria-label="code-block-15-11"></a><span class="at">    </span><span class="fu">strategy</span><span class="kw">:</span></span>
 <span id="cb15-12"><a href="#cb15-12" tabindex="-1" aria-label="code-block-15-12"></a><span class="at">      </span><span class="fu">matrix</span><span class="kw">:</span></span>
 <span id="cb15-13"><a href="#cb15-13" tabindex="-1" aria-label="code-block-15-13"></a><span class="at">        </span><span class="fu">os</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="st">"ubuntu-latest"</span><span class="kw">,</span><span class="at"> </span><span class="st">"macos-latest"</span><span class="kw">,</span><span class="at"> </span><span class="st">"windows-latest"</span><span class="kw">]</span></span>
-<span id="cb15-14"><a href="#cb15-14" tabindex="-1" aria-label="code-block-15-14"></a><span class="at">        </span><span class="fu">python-version</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="st">"3.11"</span><span class="kw">,</span><span class="at"> </span><span class="st">"3.12"</span><span class="kw">,</span><span class="at"> </span><span class="st">"3.13"</span><span class="kw">]</span></span>
+<span id="cb15-14"><a href="#cb15-14" tabindex="-1" aria-label="code-block-15-14"></a><span class="at">        </span><span class="fu">python-version</span><span class="kw">:</span><span class="at"> </span><span class="kw">[</span><span class="st">"3.12"</span><span class="kw">,</span><span class="at"> </span><span class="st">"3.13"</span><span class="kw">]</span></span>
 <span id="cb15-15"><a href="#cb15-15" tabindex="-1" aria-label="code-block-15-15"></a></span>
 <span id="cb15-16"><a href="#cb15-16" tabindex="-1" aria-label="code-block-15-16"></a><span class="at">    </span><span class="co"># Here we add the reference to the os matrix values</span></span>
 <span id="cb15-17"><a href="#cb15-17" tabindex="-1" aria-label="code-block-15-17"></a><span class="at">    </span><span class="fu">runs-on</span><span class="kw">:</span><span class="at"> ${{ matrix.os }}</span></span>
@@ -722,12 +722,12 @@ following:</p>
 </div>
 <p>The <code>{{ }}</code> are used as a means to reference configuration
 values from the matrix. This way, every possible permutation of Python
-versions 3.10 through 3.12 with the latest versions of Ubuntu, Mac OS
-and Windows operating systems will be tested, and we can expect 9 build
-jobs in total. We can also use this in the <code>name</code> key of the
-step to accurately reflect what it is doing (e.g. which Python version
-is being setup). This will be reflected in the GitHub Action output,
-making parsing those logs easier.</p>
+versions 3.12 and 3.13 with the latest versions of Ubuntu, Mac OS and
+Windows operating systems will be tested, and we can expect 6 build jobs
+in total. We can also use this in the <code>name</code> key of the step
+to accurately reflect what it is doing (e.g. which Python version is
+being setup). This will be reflected in the GitHub Action output, making
+parsing those logs easier.</p>
 <p>Let us commit and push this change and see what happens:</p>
 </section><section><h2 class="section-heading" id="summary">Summary<a class="anchor" aria-label="anchor" href="#summary"></a></h2>
 <hr class="half-width"><p>Our workflow will now be triggered every time a change to our code is
@@ -816,7 +816,7 @@ any links that you are not going to use.
   "url": "https://carpentries-incubator.github.io/better-research-software/ci-for-testing.html",
   "identifier": "https://carpentries-incubator.github.io/better-research-software/ci-for-testing.html",
   "dateCreated": "2023-10-03",
-  "dateModified": "2026-06-05",
+  "dateModified": "2026-12-07",
   "datePublished": "2026-12-07"
 }
 
