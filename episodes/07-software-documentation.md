@@ -266,35 +266,54 @@ Then focus on the technicalities of adding a license file to a code repository (
 
 :::::::
 
-::::::  challenge
-
-### Select a licence (10 min)
-
-Choose a license for your code. 
-Discuss with your neighbour or the group your choice of license and reason for choosing it.
-
-::::::
-
 :::::: challenge
 
-### Add a license to your code (5 min)
+### Add a license to your code (10 min)
 
-Add a LICENSE file containing the full text of your chosen license to your code repository.
+Choose a license for your code.
+Then, add a `LICENSE` file containing the full text of your chosen license to your code repository.
+
+After completing this, check the "About" section of your repository's GitHub landing webpage and see
+if there is now a link to the license.
+
+::: hint
+
+You can add a license file in either of the following ways:
+
+- Create a `LICENSE` file in the root of your software repository on your local machine and copy into it the text of your chosen licence (e.g. from [choosealicense.com][choosealicense]).
+- In your repository on GitHub, select "Add file" and start typing the file name `LICENSE`. GitHub will recognise that you want to add a licence and will give an option to "Choose a license template".
+
+:::
 
 ::: solution
 
-1. Licence can be done in either of the following two ways:
-    a. Create a LICENSE file in the root of your software repository on your local machine and copy into it 
-    the text of your chosen licence (you can find it online). Push your local changes to your GitHub repository. 
-    b. In your repository on GitHub, go to `Add file` option and start typing file name "LICENSE" - GitHub will
-    recognise that you want to add a licence and will offer you a choice of difference licences to choose from. Select
-    one and commit your changes, then do `git pull` locally to bring those changes to your machine.
-2. Add a copyright statement, the name of the license you are using and a mention of the LICENSE file to at least 
-one source code file (e.g. `eva_data_analysis.py`)
-3. Link to your LICENSE file from README to make this information about your code more prominent.
+For example, we could choose the [MIT License](https://opensource.org/license/mit) and create a file called `LICENSE` in our software repository root.
 
-After completing the above, check the "About" section of your repository's GitHub landing webpage and see
-if there is now a license listed.
+```text
+MIT License
+
+Copyright (c) [year] [fullname]
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+After committing and pushing the `LICENSE` file, a link to the license will appear on the repository home page on GitHub.
 
 :::
 
